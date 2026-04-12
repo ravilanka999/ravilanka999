@@ -48,8 +48,8 @@ End-to-end platform engineering: modular Terraform provisioning, App of Apps Git
 | Status | Certification |
 |---|---|
 | ✅ Achieved | AWS Certified Cloud Practitioner (CLF-C02) |
-| 🔄 In progress | Certified Kubernetes Administrator (CKA) — expected June 2026 |
-| 🔄 In progress | AWS Solutions Architect – Associate (SAA-C03) — expected August 2026 |
+| 🔄 In progress | Certified Kubernetes Administrator (CKA) — In Progress |
+| 🔄 In progress | AWS Solutions Architect – Associate (SAA-C03) —  In Progress |
 
 ---
 
